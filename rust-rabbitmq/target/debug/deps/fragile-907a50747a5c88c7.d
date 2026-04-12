@@ -1,0 +1,11 @@
+/Users/anurag/coding/projects/rabbitMQ/rust-rabbitmq/target/debug/deps/fragile-907a50747a5c88c7.d: /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/lib.rs /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/errors.rs /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/fragile.rs /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/registry.rs /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/semisticky.rs /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/sticky.rs /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/futures.rs
+
+/Users/anurag/coding/projects/rabbitMQ/rust-rabbitmq/target/debug/deps/libfragile-907a50747a5c88c7.rmeta: /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/lib.rs /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/errors.rs /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/fragile.rs /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/registry.rs /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/semisticky.rs /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/sticky.rs /Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/futures.rs
+
+/Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/lib.rs:
+/Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/errors.rs:
+/Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/fragile.rs:
+/Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/registry.rs:
+/Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/semisticky.rs:
+/Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/sticky.rs:
+/Users/anurag/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fragile-2.1.0/src/futures.rs:

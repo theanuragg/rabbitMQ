@@ -1,0 +1,30 @@
+rabbitmq:
+  url: "amqp://guest:guest@localhost:5672/"
+  virtual_host: "/"
+  heartbeat: 10
+  connection_timeout: 10
+  read_timeout: 10
+  write_timeout: 10
+
+publisher:
+  pool_size: 10
+  retry_attempts: 3
+  retry_delay_ms: 100
+
+consumer:
+  prefetch_count: 10
+  prefetch_global: true
+  auto_ack: false
+
+dlq:
+  enabled: true
+  exchange: "dlx"
+  queue: "dlq"
+  routing_key: "dlq"
+
+health:
+  check_interval_seconds: 30
+
+rpc:
+  timeout_seconds: 30
+  correlation_id_header: "correlation_id"

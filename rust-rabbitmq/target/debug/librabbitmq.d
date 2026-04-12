@@ -1,0 +1,1 @@
+/Users/anurag/coding/projects/rabbitMQ/rust-rabbitmq/target/debug/librabbitmq.rlib: /Users/anurag/coding/projects/rabbitMQ/rust-rabbitmq/src/config.rs /Users/anurag/coding/projects/rabbitMQ/rust-rabbitmq/src/consumer.rs /Users/anurag/coding/projects/rabbitMQ/rust-rabbitmq/src/lib.rs /Users/anurag/coding/projects/rabbitMQ/rust-rabbitmq/src/publisher.rs
