@@ -509,7 +509,7 @@ flowchart TD
     end
     
     subgraph "Timer"
-        Timer[Timer Ticks]
+        Ticker[Ticker Ticks]
         Interval[Every 30s]
     end
     
@@ -517,8 +517,8 @@ flowchart TD
         RMQ[RabbitMQ Server]
     end
     
-    Start --> Timer
-    Timer --> Interval
+    Start --> Ticker
+    Ticker --> Interval
     Interval --> Check
     
     Check --> Passive

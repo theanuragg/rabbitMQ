@@ -5,6 +5,11 @@
 *.so
 *.dylib
 
+# Makefiles
+Makefile
+makefile
+*.mk
+
 # Test binary
 *_test
 
@@ -90,3 +95,29 @@ secrets.yaml
 
 # Local config
 config.local.yaml
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache
+.cache/
+*.cache
+
+# Go
+*.test
+coverage.txt
+
+# Rust
+*.rlib
+*.d
+
+# Editors
+.kate/
+.settings/
